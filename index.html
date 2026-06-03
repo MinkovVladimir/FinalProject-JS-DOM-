@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alien Swarm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="containerHeader">
+            <img class="alienSwarm" src="Photo/AlienSwarm.jpg" alt="Alien Swarm">
+            <a href="index.html">Об игре</a>
+            <a href="wallpaper.html">Обои</a>
+            <a href="FAQ.html">FAQ</a>
+            <a href="https://store.steampowered.com/app/630/Alien_Swarm/"><img class="steamLogo" src="Photo/Steam.png" alt=""></a>
+        </div>
+    </header>
+    <main>
+        <div class="videoDiv">
+            <video class="alienSwarmTrailer" src="Video/AlienSwarmTrailer.mp4" controls width="1100" height="640" poster="Photo/AlienSwarmPoster.jpg" preload="auto"></video>
+        </div>
+        <div class="welcomeDiv">
+            <div class="welcomeTextDiv">
+                <img class="parasiteImg" src="Photo/Parasite.png" alt="" id="parasiteModalImgId">
+                <h1 class="welcomeTextH1">ДОБРО ПОЖАЛОВАТЬ, НОВИЧОК!</h1>
+                <p class="welcomeTextP">Письмо от IAF High Command:</p>
+                <p class="welcomeText">Поздравляем, [СОЛДАТ-СТАЖЁР!] Вступив в ряды IAF ALIEN SWARM UNIT, ты сделал первый шаг к тому, чтобы стать частью САМОЙ ЖЕСТКОЙ противопаразитарной бригады в Объединённом Космическом Пространстве! Корпус колониальной пехоты гордится тем, что сдерживает распространение ТИПА-2 ПАРАЗИТОИДОВ в самых зловонных секторах Внешнего Кольца. Пока другие отсиживаются за орбитальной обороной, МЫ СПУСКАЕМСЯ ТУДА, ГДЕ НОГА ЧЕЛОВЕКА НЕ СТУПАЛА ГОДАМИ. На данный момент под нашим контролем находится 17</p>
+                <p class="welcomeTextContinue">КОЛОНИАЛЬНЫХ СИСТЕМ, а ещё 4 — ПОД ПОЛНЫМ КАРАНТИНОМ. Однако надвигается НОВЫЙ РОЙ! Несмотря на десятки зачищенных ульев, сейчас мы начинаем самую опасную операцию в истории человечества: ПОЛНУЮ ЗАЧИСТКУ КОЛОНИИ НА ЯКОБЕ 92. ЯКОБ 92 является, насколько нам известно, ГНЕЗДОМ ГЛАВНОГО МОЗГА, где эволюционировали САМЫЕ СМЕРТОНОСНЫЕ И ХИТРЫЕ ксеноформы, с которыми мы когда-либо сталкивались. Однако это место — ЕДИНСТВЕННЫЙ САМЫЙ КЛЮЧЕВОЙ стратегический объект во всём секторе. Несколько отрядов пытались зачистить шахты ТИМОШИ и лаборатории ДЕККЕР — НИ ОДИН НЕ ВЕРНУЛСЯ ДОМОЙ ПОЛНЫМ СОСТАВОМ. IAF ALIEN SWARM UNIT добьётся успеха. МЫ не из тех, кто сдается липучкам. КОМАНДОВАНИЕ ПРИВЕТСТВУЕТ ТЕБЯ, НОВОБРАНЕЦ. ЗАРЯДИ ОРУЖИЕ. ДОБРО ПОЖАЛОВАТЬ НА ЯКОБ 92.</p>
+            </div>
+            <div class="welcomeLogoDiv">
+                <img class="alienSwarmPhoto" src="Photo/AlienSwarmText.png">
+            </div>
+        </div>
+        
+        <div class="carouselSection">
+            <p class="carouselTitle">Кадры из игры</p>
+            <div class="ContainerCarousel">
+                <button id="back">←</button>
+                <div class="slider">
+                    <div class="gallery">
+                        <img src="Photo/Carousel1.webp" alt="">
+                        <img src="Photo/Carousel2.webp" alt="">
+                        <img src="Photo/Carousel3.webp" alt="">
+                        <img src="Photo/Carousel4.webp" alt="">
+                        <img src="Photo/Carousel5.webp" alt="">
+                        <img src="Photo/Carousel6.webp" alt="">
+                        <img src="Photo/Carousel7.webp" alt="">
+                    </div>
+                </div>
+                <button id="next">→</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="containerFooter">
+            <img class="valveImg" src="Photo/Valve.png" alt="">
+            <p class="valveText">© 2026 Valve Corporation. Все права сохранены. Все торговые марки являются собственностью соответствующих владельцев в США и других странах. Все цены указаны с учётом НДС (если применимо).</p>
+        </div>
+    </footer>
+
+    <div id="parasiteModal" class="modalOverlay">
+        <div class="modalContainer">
+            <h2>⚠️ ПАРАЗИТ ТИПА-2 ⚠️</h2>
+            <p><strong>ВНИМАНИЕ, СОЛДАТ!</strong></p>
+            <p>Вы активировали сигнализацию IAF. Этот паразитоид представляет критическую угрозу.</p>
+            <p>Немедленно сообщите командованию о заражённой зоне.</p>
+            <button id="close">ЗАКРЫТЬ</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
